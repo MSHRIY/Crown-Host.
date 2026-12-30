@@ -1,0 +1,90 @@
+ 
+
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crown Host | استضافة كراون</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#080d1b;
+color:white;
+}
+header{
+padding:22px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #202b45;
+}
+.logo{font-size:26px;font-weight:bold;color:#668cff}
+nav a{color:white;text-decoration:none;margin:0 12px}
+.hero{text-align:center;padding:100px 20px}
+.hero h1{font-size:48px}
+.hero span{color:#668cff}
+.hero p{color:#aab4ca;font-size:18px;line-height:2}
+.btn{
+background:#4169e1;
+color:white;padding:14px 28px;
+border:0;border-radius:9px;
+font-size:17px;cursor:pointer;
+}
+section{padding:55px 8%;text-align:center}
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;margin-top:30px
+}
+.card{
+background:#111a30;
+border:1px solid #293858;
+padding:30px;border-radius:15px
+}
+.card h3{color:#7798ff}
+footer{text-align:center;padding:30px;color:#8490aa}
+@media(max-width:600px){
+.hero h1{font-size:34px}
+nav{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">👑 CROWN HOST</div>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#plans">الباقات</a>
+<a href="#features">المميزات</a>
+</nav>
+</header>
+<div class="hero" id="home">
+<h1>مرحباً بك في <span>CROWN HOST</span></h1>
+<p>استضافة احترافية لبوتات Discord بأداء قوي واستقرار على مدار الساعة.</p>
+<button class="btn">ابدأ الآن</button>
+</div>
+<section id="plans">
+<h1>باقات الاستضافة</h1>
+<div class="cards">
+<div class="card"><h3>الباقة العادية</h3><p>استضافة مناسبة للمشاريع الصغيرة</p></div>
+<div class="card"><h3>الباقة المتوسطة</h3><p>أداء أفضل لمشاريعك</p></div>
+<div class="card"><h3>الباقة الماسية</h3><p>قوة واستقرار لمشاريعك</p></div>
+</div>
+</section>
+<section id="features">
+<h1>لماذا Crown Host؟</h1>
+<div class="cards">
+<div class="card">⚡ سرعة عالية</div>
+<div class="card">🛡️ حماية وأمان</div>
+<div class="card">🕒 تشغيل 24/7</div>
+</div>
+</section>
+<footer>جميع الحقوق محفوظة © Crown Host 2026</footer>
+</body>
+</html>
+
